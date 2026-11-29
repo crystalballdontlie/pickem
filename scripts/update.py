@@ -591,8 +591,9 @@ def load_manual_side_bets(path: Path) -> dict[int, dict]:
             continue
         result = (row.get("result") or "").strip()
         winners = [w.strip() for w in (row.get("winners") or "").split(";") if w.strip()]
+        note = (row.get("note") or "").strip()
         if result or winners:
-            out[n] = {"result": result, "winners": winners}
+            out[n] = {"result": result, "winners": winners, "note": note}
     return out
 
 
@@ -640,6 +641,8 @@ def build_side_bets(defs: list[dict], people: list[dict], games: list[dict], man
 
         if man:
             summary = f"Result: {result_label}." if result_label else "Result posted."
+            if man.get("note"):
+                summary += " " + man["note"].rstrip(".") + "."
         elif info:
             summary = info["summary"]
         else:
