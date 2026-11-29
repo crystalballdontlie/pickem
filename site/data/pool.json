@@ -4,9 +4,9 @@
  "season": 2026,
  "season_label": "2026-27",
  "games_per_team": 82,
- "generated_at": "2026-11-28T17:31:27+00:00",
- "last_game_date": "2026-11-27",
- "games_played_total": 281,
+ "generated_at": "2026-11-29T02:07:50+00:00",
+ "last_game_date": "2026-11-28",
+ "games_played_total": 283,
  "check": {
   "status": "match",
   "mismatches": [],
@@ -341,15 +341,15 @@
    "abbr": "ORL",
    "name": "Orlando Magic",
    "conf": "East",
-   "w": 7,
+   "w": 8,
    "l": 10,
    "line": 43.5,
-   "gp": 17,
-   "remaining": 65,
-   "proj": 33.8,
+   "gp": 18,
+   "remaining": 64,
+   "proj": 36.4,
    "result": null,
    "lean": "under",
-   "flip_after": 5,
+   "flip_after": 4,
    "flip_on": "win",
    "swing": false,
    "picked_over": 6,
@@ -378,14 +378,14 @@
    "name": "Washington Wizards",
    "conf": "East",
    "w": 7,
-   "l": 12,
+   "l": 13,
    "line": 34.5,
-   "gp": 19,
-   "remaining": 63,
-   "proj": 30.2,
+   "gp": 20,
+   "remaining": 62,
+   "proj": 28.7,
    "result": null,
    "lean": "under",
-   "flip_after": 2,
+   "flip_after": 3,
    "flip_on": "win",
    "swing": false,
    "picked_over": 4,
@@ -446,40 +446,40 @@
    "picked_under": 4
   },
   {
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "conf": "East",
+   "w": 5,
+   "l": 14,
+   "line": 24.5,
+   "gp": 19,
+   "remaining": 63,
+   "proj": 21.6,
+   "result": null,
+   "lean": "under",
+   "flip_after": 1,
+   "flip_on": "win",
+   "swing": true,
+   "picked_over": 2,
+   "picked_under": 7
+  },
+  {
    "abbr": "CHA",
    "name": "Charlotte Hornets",
    "conf": "East",
    "w": 4,
-   "l": 13,
-   "line": 37.5,
-   "gp": 17,
-   "remaining": 65,
-   "proj": 19.3,
-   "result": null,
-   "lean": "under",
-   "flip_after": 7,
-   "flip_on": "win",
-   "swing": false,
-   "picked_over": 5,
-   "picked_under": 4
-  },
-  {
-   "abbr": "BKN",
-   "name": "Brooklyn Nets",
-   "conf": "East",
-   "w": 4,
    "l": 14,
-   "line": 24.5,
+   "line": 37.5,
    "gp": 18,
    "remaining": 64,
    "proj": 18.2,
    "result": null,
    "lean": "under",
-   "flip_after": 2,
+   "flip_after": 8,
    "flip_on": "win",
    "swing": false,
-   "picked_over": 2,
-   "picked_under": 7
+   "picked_over": 5,
+   "picked_under": 4
   },
   {
    "abbr": "LAC",
@@ -574,7 +574,7 @@
      "pick": "over",
      "state": "off_pace",
      "lock": false,
-     "swing": false
+     "swing": true
     },
     "CHA": {
      "pick": "under",
@@ -750,9 +750,9 @@
    "on_pace": 18,
    "points": 0,
    "projected": 21,
-   "at_stake": 5,
+   "at_stake": 6,
    "proj_low": 16,
-   "proj_high": 21,
+   "proj_high": 22,
    "rank": 1
   },
   {
@@ -774,7 +774,7 @@
      "pick": "under",
      "state": "on_pace",
      "lock": false,
-     "swing": false
+     "swing": true
     },
     "CHA": {
      "pick": "under",
@@ -950,8 +950,8 @@
    "on_pace": 18,
    "points": 0,
    "projected": 21,
-   "at_stake": 4,
-   "proj_low": 19,
+   "at_stake": 5,
+   "proj_low": 18,
    "proj_high": 23,
    "rank": 1
   },
@@ -974,7 +974,7 @@
      "pick": "under",
      "state": "on_pace",
      "lock": false,
-     "swing": false
+     "swing": true
     },
     "CHA": {
      "pick": "over",
@@ -1150,8 +1150,8 @@
    "on_pace": 18,
    "points": 0,
    "projected": 20,
-   "at_stake": 5,
-   "proj_low": 20,
+   "at_stake": 6,
+   "proj_low": 19,
    "proj_high": 25,
    "rank": 3
   },
@@ -1174,7 +1174,7 @@
      "pick": "under",
      "state": "on_pace",
      "lock": true,
-     "swing": false
+     "swing": true
     },
     "CHA": {
      "pick": "under",
@@ -1350,8 +1350,8 @@
    "on_pace": 16,
    "points": 0,
    "projected": 19,
-   "at_stake": 4,
-   "proj_low": 17,
+   "at_stake": 6,
+   "proj_low": 15,
    "proj_high": 21,
    "rank": 4
   },
@@ -1374,7 +1374,7 @@
      "pick": "under",
      "state": "on_pace",
      "lock": false,
-     "swing": false
+     "swing": true
     },
     "CHA": {
      "pick": "over",
@@ -1550,8 +1550,8 @@
    "on_pace": 15,
    "points": 0,
    "projected": 17,
-   "at_stake": 4,
-   "proj_low": 13,
+   "at_stake": 5,
+   "proj_low": 12,
    "proj_high": 17,
    "rank": 5
   },
@@ -1574,7 +1574,7 @@
      "pick": "under",
      "state": "on_pace",
      "lock": false,
-     "swing": false
+     "swing": true
     },
     "CHA": {
      "pick": "over",
@@ -1750,8 +1750,8 @@
    "on_pace": 13,
    "points": 0,
    "projected": 16,
-   "at_stake": 4,
-   "proj_low": 16,
+   "at_stake": 5,
+   "proj_low": 15,
    "proj_high": 20,
    "rank": 6
   },
@@ -1774,7 +1774,7 @@
      "pick": "under",
      "state": "on_pace",
      "lock": false,
-     "swing": false
+     "swing": true
     },
     "CHA": {
      "pick": "over",
@@ -1950,8 +1950,8 @@
    "on_pace": 14,
    "points": 0,
    "projected": 16,
-   "at_stake": 5,
-   "proj_low": 14,
+   "at_stake": 6,
+   "proj_low": 13,
    "proj_high": 19,
    "rank": 6
   },
@@ -1974,7 +1974,7 @@
      "pick": "under",
      "state": "on_pace",
      "lock": false,
-     "swing": false
+     "swing": true
     },
     "CHA": {
      "pick": "under",
@@ -2150,8 +2150,8 @@
    "on_pace": 13,
    "points": 0,
    "projected": 14,
-   "at_stake": 4,
-   "proj_low": 12,
+   "at_stake": 5,
+   "proj_low": 11,
    "proj_high": 16,
    "rank": 8
   },
@@ -2174,7 +2174,7 @@
      "pick": "over",
      "state": "off_pace",
      "lock": false,
-     "swing": false
+     "swing": true
     },
     "CHA": {
      "pick": "over",
@@ -2350,9 +2350,9 @@
    "on_pace": 11,
    "points": 0,
    "projected": 12,
-   "at_stake": 4,
+   "at_stake": 5,
    "proj_low": 10,
-   "proj_high": 14,
+   "proj_high": 15,
    "rank": 9
   }
  ],
