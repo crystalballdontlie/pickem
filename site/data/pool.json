@@ -4,15 +4,51 @@
  "season": 2026,
  "season_label": "2026-27",
  "games_per_team": 82,
- "generated_at": "2026-12-02T02:11:32+00:00",
- "last_game_date": "2026-11-30",
- "games_played_total": 303,
+ "generated_at": "2026-12-02T04:14:11+00:00",
+ "last_game_date": "2026-12-01",
+ "games_played_total": 308,
  "check": {
   "status": "match",
   "mismatches": [],
   "recent": []
  },
  "teams": [
+  {
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "conf": "West",
+   "w": 17,
+   "l": 5,
+   "line": 48.5,
+   "gp": 22,
+   "remaining": 60,
+   "proj": 63.4,
+   "result": null,
+   "lean": "over",
+   "flip_after": 7,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 5,
+   "picked_under": 4
+  },
+  {
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "conf": "East",
+   "w": 17,
+   "l": 5,
+   "line": 50.5,
+   "gp": 22,
+   "remaining": 60,
+   "proj": 63.4,
+   "result": null,
+   "lean": "over",
+   "flip_after": 6,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 5,
+   "picked_under": 4
+  },
   {
    "abbr": "SAS",
    "name": "San Antonio Spurs",
@@ -32,24 +68,6 @@
    "picked_under": 5
   },
   {
-   "abbr": "HOU",
-   "name": "Houston Rockets",
-   "conf": "West",
-   "w": 16,
-   "l": 5,
-   "line": 48.5,
-   "gp": 21,
-   "remaining": 61,
-   "proj": 62.5,
-   "result": null,
-   "lean": "over",
-   "flip_after": 7,
-   "flip_on": "loss",
-   "swing": false,
-   "picked_over": 5,
-   "picked_under": 4
-  },
-  {
    "abbr": "LAL",
    "name": "Los Angeles Lakers",
    "conf": "West",
@@ -66,42 +84,6 @@
    "swing": false,
    "picked_over": 3,
    "picked_under": 6
-  },
-  {
-   "abbr": "PHI",
-   "name": "Philadelphia 76ers",
-   "conf": "East",
-   "w": 16,
-   "l": 5,
-   "line": 50.5,
-   "gp": 21,
-   "remaining": 61,
-   "proj": 62.5,
-   "result": null,
-   "lean": "over",
-   "flip_after": 5,
-   "flip_on": "loss",
-   "swing": false,
-   "picked_over": 5,
-   "picked_under": 4
-  },
-  {
-   "abbr": "MEM",
-   "name": "Memphis Grizzlies",
-   "conf": "West",
-   "w": 15,
-   "l": 6,
-   "line": 29.5,
-   "gp": 21,
-   "remaining": 61,
-   "proj": 58.6,
-   "result": null,
-   "lean": "over",
-   "flip_after": 21,
-   "flip_on": "loss",
-   "swing": false,
-   "picked_over": 4,
-   "picked_under": 5
   },
   {
    "abbr": "MIN",
@@ -140,18 +122,36 @@
    "picked_under": 5
   },
   {
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "conf": "West",
+   "w": 15,
+   "l": 7,
+   "line": 29.5,
+   "gp": 22,
+   "remaining": 60,
+   "proj": 55.9,
+   "result": null,
+   "lean": "over",
+   "flip_after": 20,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 4,
+   "picked_under": 5
+  },
+  {
    "abbr": "ATL",
    "name": "Atlanta Hawks",
    "conf": "East",
    "w": 13,
-   "l": 6,
+   "l": 7,
    "line": 43.5,
-   "gp": 19,
-   "remaining": 63,
-   "proj": 56.1,
+   "gp": 20,
+   "remaining": 62,
+   "proj": 53.3,
    "result": null,
    "lean": "over",
-   "flip_after": 6,
+   "flip_after": 5,
    "flip_on": "loss",
    "swing": false,
    "picked_over": 5,
@@ -179,15 +179,15 @@
    "abbr": "MIA",
    "name": "Miami Heat",
    "conf": "East",
-   "w": 12,
+   "w": 13,
    "l": 7,
    "line": 45.5,
-   "gp": 19,
-   "remaining": 63,
-   "proj": 51.8,
+   "gp": 20,
+   "remaining": 62,
+   "proj": 53.3,
    "result": null,
    "lean": "over",
-   "flip_after": 3,
+   "flip_after": 4,
    "flip_on": "loss",
    "swing": false,
    "picked_over": 6,
@@ -230,24 +230,6 @@
    "picked_under": 3
   },
   {
-   "abbr": "NYK",
-   "name": "New York Knicks",
-   "conf": "East",
-   "w": 12,
-   "l": 8,
-   "line": 52.5,
-   "gp": 20,
-   "remaining": 62,
-   "proj": 49.2,
-   "result": null,
-   "lean": "under",
-   "flip_after": 3,
-   "flip_on": "win",
-   "swing": false,
-   "picked_over": 6,
-   "picked_under": 3
-  },
-  {
    "abbr": "DEN",
    "name": "Denver Nuggets",
    "conf": "West",
@@ -264,6 +246,24 @@
    "swing": true,
    "picked_over": 5,
    "picked_under": 4
+  },
+  {
+   "abbr": "NYK",
+   "name": "New York Knicks",
+   "conf": "East",
+   "w": 12,
+   "l": 9,
+   "line": 52.5,
+   "gp": 21,
+   "remaining": 61,
+   "proj": 46.9,
+   "result": null,
+   "lean": "under",
+   "flip_after": 5,
+   "flip_on": "win",
+   "swing": false,
+   "picked_over": 6,
+   "picked_under": 3
   },
   {
    "abbr": "GSW",
@@ -342,54 +342,72 @@
    "name": "Cleveland Cavaliers",
    "conf": "East",
    "w": 9,
-   "l": 11,
+   "l": 12,
    "line": 47.5,
-   "gp": 20,
-   "remaining": 62,
-   "proj": 36.9,
+   "gp": 21,
+   "remaining": 61,
+   "proj": 35.1,
    "result": null,
    "lean": "under",
-   "flip_after": 7,
+   "flip_after": 8,
    "flip_on": "win",
    "swing": false,
    "picked_over": 8,
    "picked_under": 1
   },
   {
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "conf": "East",
+   "w": 8,
+   "l": 12,
+   "line": 29.5,
+   "gp": 20,
+   "remaining": 62,
+   "proj": 32.8,
+   "result": null,
+   "lean": "over",
+   "flip_after": 3,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 3,
+   "picked_under": 6
+  },
+  {
    "abbr": "TOR",
    "name": "Toronto Raptors",
    "conf": "East",
    "w": 8,
-   "l": 11,
+   "l": 12,
    "line": 46.5,
-   "gp": 19,
-   "remaining": 63,
-   "proj": 34.5,
+   "gp": 20,
+   "remaining": 62,
+   "proj": 32.8,
    "result": null,
    "lean": "under",
-   "flip_after": 7,
+   "flip_after": 8,
    "flip_on": "win",
    "swing": false,
    "picked_over": 6,
    "picked_under": 3
   },
   {
-   "abbr": "CHI",
-   "name": "Chicago Bulls",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
    "conf": "East",
    "w": 7,
-   "l": 12,
-   "line": 29.5,
-   "gp": 19,
-   "remaining": 63,
-   "proj": 30.2,
+   "l": 14,
+   "line": 44.5,
+   "gp": 21,
+   "remaining": 61,
+   "proj": 27.3,
    "result": null,
-   "lean": "over",
-   "flip_after": 1,
-   "flip_on": "loss",
-   "swing": true,
-   "picked_over": 3,
-   "picked_under": 6
+   "lean": "under",
+   "flip_after": 10,
+   "flip_on": "win",
+   "swing": false,
+   "picked_over": 7,
+   "picked_under": 2
   },
   {
    "abbr": "WAS",
@@ -426,24 +444,6 @@
    "swing": true,
    "picked_over": 5,
    "picked_under": 4
-  },
-  {
-   "abbr": "IND",
-   "name": "Indiana Pacers",
-   "conf": "East",
-   "w": 6,
-   "l": 14,
-   "line": 44.5,
-   "gp": 20,
-   "remaining": 62,
-   "proj": 24.6,
-   "result": null,
-   "lean": "under",
-   "flip_after": 11,
-   "flip_on": "win",
-   "swing": false,
-   "picked_over": 7,
-   "picked_under": 2
   },
   {
    "abbr": "CHA",
@@ -586,7 +586,7 @@
      "pick": "over",
      "state": "on_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "CLE": {
      "pick": "over",
@@ -750,8 +750,8 @@
    "on_pace": 22,
    "points": 0,
    "projected": 24,
-   "at_stake": 5,
-   "proj_low": 19,
+   "at_stake": 4,
+   "proj_low": 20,
    "proj_high": 24,
    "rank": 1
   },
@@ -786,7 +786,7 @@
      "pick": "over",
      "state": "on_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "CLE": {
      "pick": "over",
@@ -950,8 +950,8 @@
    "on_pace": 17,
    "points": 0,
    "projected": 20,
-   "at_stake": 5,
-   "proj_low": 15,
+   "at_stake": 4,
+   "proj_low": 16,
    "proj_high": 20,
    "rank": 2
   },
@@ -986,7 +986,7 @@
      "pick": "under",
      "state": "off_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "CLE": {
      "pick": "over",
@@ -1150,9 +1150,9 @@
    "on_pace": 16,
    "points": 0,
    "projected": 19,
-   "at_stake": 5,
+   "at_stake": 4,
    "proj_low": 18,
-   "proj_high": 23,
+   "proj_high": 22,
    "rank": 3
   },
   {
@@ -1186,7 +1186,7 @@
      "pick": "over",
      "state": "on_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "CLE": {
      "pick": "over",
@@ -1350,8 +1350,8 @@
    "on_pace": 16,
    "points": 0,
    "projected": 18,
-   "at_stake": 5,
-   "proj_low": 14,
+   "at_stake": 4,
+   "proj_low": 15,
    "proj_high": 19,
    "rank": 4
   },
@@ -1386,7 +1386,7 @@
      "pick": "under",
      "state": "off_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "CLE": {
      "pick": "over",
@@ -1550,9 +1550,9 @@
    "on_pace": 14,
    "points": 0,
    "projected": 17,
-   "at_stake": 5,
+   "at_stake": 4,
    "proj_low": 16,
-   "proj_high": 21,
+   "proj_high": 20,
    "rank": 5
   },
   {
@@ -1586,7 +1586,7 @@
      "pick": "under",
      "state": "off_pace",
      "lock": true,
-     "swing": true
+     "swing": false
     },
     "CLE": {
      "pick": "over",
@@ -1750,9 +1750,9 @@
    "on_pace": 14,
    "points": 0,
    "projected": 16,
-   "at_stake": 6,
+   "at_stake": 4,
    "proj_low": 15,
-   "proj_high": 21,
+   "proj_high": 19,
    "rank": 6
   },
   {
@@ -1786,7 +1786,7 @@
      "pick": "under",
      "state": "off_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "CLE": {
      "pick": "over",
@@ -1950,9 +1950,9 @@
    "on_pace": 13,
    "points": 0,
    "projected": 14,
-   "at_stake": 5,
+   "at_stake": 4,
    "proj_low": 12,
-   "proj_high": 17,
+   "proj_high": 16,
    "rank": 7
   },
   {
@@ -1986,7 +1986,7 @@
      "pick": "under",
      "state": "off_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "CLE": {
      "pick": "over",
@@ -2150,9 +2150,9 @@
    "on_pace": 11,
    "points": 0,
    "projected": 13,
-   "at_stake": 5,
+   "at_stake": 4,
    "proj_low": 13,
-   "proj_high": 18,
+   "proj_high": 17,
    "rank": 8
   },
   {
@@ -2186,7 +2186,7 @@
      "pick": "under",
      "state": "off_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "CLE": {
      "pick": "under",
@@ -2350,9 +2350,9 @@
    "on_pace": 11,
    "points": 0,
    "projected": 12,
-   "at_stake": 5,
+   "at_stake": 4,
    "proj_low": 10,
-   "proj_high": 15,
+   "proj_high": 14,
    "rank": 9
   }
  ],
@@ -2413,7 +2413,7 @@
    "question": "Who will be the first team to 20 wins?",
    "automatic": true,
    "final": false,
-   "summary": "Closest: San Antonio Spurs with 17 wins.",
+   "summary": "Closest: Houston Rockets, Philadelphia 76ers and San Antonio Spurs with 17 wins.",
    "result": null,
    "entrants": 7,
    "pot": 35,
