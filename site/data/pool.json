@@ -4,13 +4,24 @@
  "season": 2026,
  "season_label": "2026-27",
  "games_per_team": 82,
- "generated_at": "2026-12-04T02:07:51+00:00",
+ "generated_at": "2026-12-04T03:08:37+00:00",
  "last_game_date": "2026-12-02",
  "games_played_total": 322,
  "check": {
-  "status": "match",
+  "status": "settling",
   "mismatches": [],
-  "recent": []
+  "recent": [
+   {
+    "team": "MIA",
+    "balldontlie": "13-7",
+    "espn": "14-7"
+   },
+   {
+    "team": "WAS",
+    "balldontlie": "7-14",
+    "espn": "7-15"
+   }
+  ]
  },
  "teams": [
   {
