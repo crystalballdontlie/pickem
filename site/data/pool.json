@@ -4,9 +4,9 @@
  "season": 2026,
  "season_label": "2026-27",
  "games_per_team": 82,
- "generated_at": "2026-12-04T05:07:05+00:00",
+ "generated_at": "2026-12-04T06:11:07+00:00",
  "last_game_date": "2026-12-03",
- "games_played_total": 324,
+ "games_played_total": 325,
  "check": {
   "status": "match",
   "mismatches": [],
@@ -104,6 +104,24 @@
    "picked_under": 4
   },
   {
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "conf": "West",
+   "w": 15,
+   "l": 7,
+   "line": 40.5,
+   "gp": 22,
+   "remaining": 60,
+   "proj": 55.9,
+   "result": null,
+   "lean": "over",
+   "flip_after": 9,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 4,
+   "picked_under": 5
+  },
+  {
    "abbr": "DET",
    "name": "Detroit Pistons",
    "conf": "East",
@@ -138,24 +156,6 @@
    "swing": false,
    "picked_over": 6,
    "picked_under": 3
-  },
-  {
-   "abbr": "POR",
-   "name": "Portland Trail Blazers",
-   "conf": "West",
-   "w": 14,
-   "l": 7,
-   "line": 40.5,
-   "gp": 21,
-   "remaining": 61,
-   "proj": 54.7,
-   "result": null,
-   "lean": "over",
-   "flip_after": 8,
-   "flip_on": "loss",
-   "swing": false,
-   "picked_over": 4,
-   "picked_under": 5
   },
   {
    "abbr": "MEM",
@@ -500,24 +500,6 @@
    "picked_under": 5
   },
   {
-   "abbr": "UTA",
-   "name": "Utah Jazz",
-   "conf": "West",
-   "w": 5,
-   "l": 17,
-   "line": 36.5,
-   "gp": 22,
-   "remaining": 60,
-   "proj": 18.6,
-   "result": null,
-   "lean": "under",
-   "flip_after": 9,
-   "flip_on": "win",
-   "swing": false,
-   "picked_over": 6,
-   "picked_under": 3
-  },
-  {
    "abbr": "MIL",
    "name": "Milwaukee Bucks",
    "conf": "East",
@@ -534,6 +516,24 @@
    "swing": false,
    "picked_over": 2,
    "picked_under": 7
+  },
+  {
+   "abbr": "UTA",
+   "name": "Utah Jazz",
+   "conf": "West",
+   "w": 5,
+   "l": 18,
+   "line": 36.5,
+   "gp": 23,
+   "remaining": 59,
+   "proj": 17.8,
+   "result": null,
+   "lean": "under",
+   "flip_after": 10,
+   "flip_on": "win",
+   "swing": false,
+   "picked_over": 6,
+   "picked_under": 3
   },
   {
    "abbr": "SAC",
