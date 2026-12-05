@@ -4,9 +4,9 @@
  "season": 2026,
  "season_label": "2026-27",
  "games_per_team": 82,
- "generated_at": "2026-12-05T04:14:15+00:00",
+ "generated_at": "2026-12-05T06:10:58+00:00",
  "last_game_date": "2026-12-04",
- "games_played_total": 326,
+ "games_played_total": 327,
  "check": {
   "status": "match",
   "mismatches": [],
@@ -17,12 +17,12 @@
    "abbr": "SAS",
    "name": "San Antonio Spurs",
    "conf": "West",
-   "w": 18,
+   "w": 19,
    "l": 5,
    "line": 60.5,
-   "gp": 23,
-   "remaining": 59,
-   "proj": 64.2,
+   "gp": 24,
+   "remaining": 58,
+   "proj": 64.9,
    "result": null,
    "lean": "over",
    "flip_after": 2,
@@ -212,24 +212,6 @@
    "picked_under": 4
   },
   {
-   "abbr": "DAL",
-   "name": "Dallas Mavericks",
-   "conf": "West",
-   "w": 12,
-   "l": 9,
-   "line": 33.5,
-   "gp": 21,
-   "remaining": 61,
-   "proj": 46.9,
-   "result": null,
-   "lean": "over",
-   "flip_after": 9,
-   "flip_on": "loss",
-   "swing": false,
-   "picked_over": 6,
-   "picked_under": 3
-  },
-  {
    "abbr": "DEN",
    "name": "Denver Nuggets",
    "conf": "West",
@@ -246,6 +228,24 @@
    "swing": false,
    "picked_over": 5,
    "picked_under": 4
+  },
+  {
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "conf": "West",
+   "w": 12,
+   "l": 10,
+   "line": 33.5,
+   "gp": 22,
+   "remaining": 60,
+   "proj": 44.7,
+   "result": null,
+   "lean": "over",
+   "flip_after": 8,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 6,
+   "picked_under": 3
   },
   {
    "abbr": "NYK",
@@ -2413,7 +2413,7 @@
    "question": "Who will be the first team to 20 wins?",
    "automatic": true,
    "final": false,
-   "summary": "Closest: Philadelphia 76ers and San Antonio Spurs with 18 wins.",
+   "summary": "Closest: San Antonio Spurs with 19 wins.",
    "result": null,
    "entrants": 7,
    "pot": 35,
@@ -2438,7 +2438,7 @@
       "Maria"
      ],
      "winner": false,
-     "status": "18 wins"
+     "status": "19 wins"
     },
     {
      "label": "Minnesota Timberwolves",
