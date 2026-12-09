@@ -4,9 +4,9 @@
  "season": 2026,
  "season_label": "2026-27",
  "games_per_team": 82,
- "generated_at": "2026-12-09T04:14:10+00:00",
+ "generated_at": "2026-12-09T06:10:57+00:00",
  "last_game_date": "2026-12-08",
- "games_played_total": 341,
+ "games_played_total": 342,
  "check": {
   "status": "match",
   "mismatches": [],
@@ -17,15 +17,15 @@
    "abbr": "SAS",
    "name": "San Antonio Spurs",
    "conf": "West",
-   "w": 19,
+   "w": 20,
    "l": 5,
    "line": 60.5,
-   "gp": 24,
-   "remaining": 58,
-   "proj": 64.9,
+   "gp": 25,
+   "remaining": 57,
+   "proj": 65.6,
    "result": null,
    "lean": "over",
-   "flip_after": 2,
+   "flip_after": 3,
    "flip_on": "loss",
    "swing": false,
    "picked_over": 4,
@@ -122,24 +122,6 @@
    "picked_under": 4
   },
   {
-   "abbr": "MEM",
-   "name": "Memphis Grizzlies",
-   "conf": "West",
-   "w": 16,
-   "l": 8,
-   "line": 29.5,
-   "gp": 24,
-   "remaining": 58,
-   "proj": 54.7,
-   "result": null,
-   "lean": "over",
-   "flip_after": 21,
-   "flip_on": "loss",
-   "swing": false,
-   "picked_over": 4,
-   "picked_under": 5
-  },
-  {
    "abbr": "POR",
    "name": "Portland Trail Blazers",
    "conf": "West",
@@ -152,6 +134,24 @@
    "result": null,
    "lean": "over",
    "flip_after": 8,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 4,
+   "picked_under": 5
+  },
+  {
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "conf": "West",
+   "w": 16,
+   "l": 9,
+   "line": 29.5,
+   "gp": 25,
+   "remaining": 57,
+   "proj": 52.5,
+   "result": null,
+   "lean": "over",
+   "flip_after": 20,
    "flip_on": "loss",
    "swing": false,
    "picked_over": 4,
@@ -2412,14 +2412,28 @@
    "title": "Out the Gate Excellence",
    "question": "Who will be the first team to 20 wins?",
    "automatic": true,
-   "final": false,
-   "summary": "Closest: San Antonio Spurs with 19 wins.",
-   "result": null,
+   "final": true,
+   "summary": "San Antonio Spurs reached 20 wins first (2026-12-08).",
+   "result": "San Antonio Spurs",
    "entrants": 7,
    "pot": 35,
-   "winners": [],
-   "share": null,
+   "winners": [
+    "Amos Goldbaum",
+    "Jon Stich",
+    "Maria"
+   ],
+   "share": 11.67,
    "groups": [
+    {
+     "label": "San Antonio Spurs",
+     "names": [
+      "Amos Goldbaum",
+      "Jon Stich",
+      "Maria"
+     ],
+     "winner": true,
+     "status": "20 wins"
+    },
     {
      "label": "Oklahoma City Thunder",
      "names": [
@@ -2429,16 +2443,6 @@
      ],
      "winner": false,
      "status": "11 wins"
-    },
-    {
-     "label": "San Antonio Spurs",
-     "names": [
-      "Amos Goldbaum",
-      "Jon Stich",
-      "Maria"
-     ],
-     "winner": false,
-     "status": "19 wins"
     },
     {
      "label": "Minnesota Timberwolves",
