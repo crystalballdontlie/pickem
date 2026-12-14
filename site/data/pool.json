@@ -4,9 +4,9 @@
  "season": 2026,
  "season_label": "2026-27",
  "games_per_team": 82,
- "generated_at": "2026-12-13T23:45:10+00:00",
+ "generated_at": "2026-12-14T00:47:36+00:00",
  "last_game_date": "2026-12-13",
- "games_played_total": 365,
+ "games_played_total": 366,
  "check": {
   "status": "match",
   "mismatches": [],
@@ -158,24 +158,6 @@
    "picked_under": 5
   },
   {
-   "abbr": "DET",
-   "name": "Detroit Pistons",
-   "conf": "East",
-   "w": 15,
-   "l": 8,
-   "line": 48.5,
-   "gp": 23,
-   "remaining": 59,
-   "proj": 53.5,
-   "result": null,
-   "lean": "over",
-   "flip_after": 3,
-   "flip_on": "loss",
-   "swing": false,
-   "picked_over": 6,
-   "picked_under": 3
-  },
-  {
    "abbr": "ATL",
    "name": "Atlanta Hawks",
    "conf": "East",
@@ -192,6 +174,24 @@
    "swing": false,
    "picked_over": 5,
    "picked_under": 4
+  },
+  {
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "conf": "East",
+   "w": 15,
+   "l": 9,
+   "line": 48.5,
+   "gp": 24,
+   "remaining": 58,
+   "proj": 51.2,
+   "result": null,
+   "lean": "over",
+   "flip_after": 2,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 6,
+   "picked_under": 3
   },
   {
    "abbr": "POR",
@@ -374,6 +374,24 @@
    "picked_under": 1
   },
   {
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "conf": "East",
+   "w": 10,
+   "l": 15,
+   "line": 44.5,
+   "gp": 25,
+   "remaining": 57,
+   "proj": 32.8,
+   "result": null,
+   "lean": "under",
+   "flip_after": 8,
+   "flip_on": "win",
+   "swing": false,
+   "picked_over": 7,
+   "picked_under": 2
+  },
+  {
    "abbr": "CHI",
    "name": "Chicago Bulls",
    "conf": "East",
@@ -390,24 +408,6 @@
    "swing": false,
    "picked_over": 3,
    "picked_under": 6
-  },
-  {
-   "abbr": "IND",
-   "name": "Indiana Pacers",
-   "conf": "East",
-   "w": 9,
-   "l": 15,
-   "line": 44.5,
-   "gp": 24,
-   "remaining": 58,
-   "proj": 30.8,
-   "result": null,
-   "lean": "under",
-   "flip_after": 9,
-   "flip_on": "win",
-   "swing": false,
-   "picked_over": 7,
-   "picked_under": 2
   },
   {
    "abbr": "WAS",
