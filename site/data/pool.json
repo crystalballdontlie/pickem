@@ -4,9 +4,9 @@
  "season": 2026,
  "season_label": "2026-27",
  "games_per_team": 82,
- "generated_at": "2026-12-16T03:41:40+00:00",
- "last_game_date": "2026-12-14",
- "games_played_total": 380,
+ "generated_at": "2026-12-16T04:14:10+00:00",
+ "last_game_date": "2026-12-15",
+ "games_played_total": 381,
  "check": {
   "status": "match",
   "mismatches": [],
@@ -17,12 +17,12 @@
    "abbr": "SAS",
    "name": "San Antonio Spurs",
    "conf": "West",
-   "w": 21,
+   "w": 22,
    "l": 5,
    "line": 60.5,
-   "gp": 26,
-   "remaining": 56,
-   "proj": 66.2,
+   "gp": 27,
+   "remaining": 55,
+   "proj": 66.8,
    "result": null,
    "lean": "over",
    "flip_after": 3,
@@ -356,24 +356,6 @@
    "picked_under": 6
   },
   {
-   "abbr": "CLE",
-   "name": "Cleveland Cavaliers",
-   "conf": "East",
-   "w": 10,
-   "l": 15,
-   "line": 47.5,
-   "gp": 25,
-   "remaining": 57,
-   "proj": 32.8,
-   "result": null,
-   "lean": "under",
-   "flip_after": 11,
-   "flip_on": "win",
-   "swing": false,
-   "picked_over": 8,
-   "picked_under": 1
-  },
-  {
    "abbr": "IND",
    "name": "Indiana Pacers",
    "conf": "East",
@@ -408,6 +390,24 @@
    "swing": false,
    "picked_over": 6,
    "picked_under": 3
+  },
+  {
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "conf": "East",
+   "w": 10,
+   "l": 16,
+   "line": 47.5,
+   "gp": 26,
+   "remaining": 56,
+   "proj": 31.5,
+   "result": null,
+   "lean": "under",
+   "flip_after": 13,
+   "flip_on": "win",
+   "swing": false,
+   "picked_over": 8,
+   "picked_under": 1
   },
   {
    "abbr": "BKN",
@@ -2432,7 +2432,7 @@
       "Maria"
      ],
      "winner": true,
-     "status": "21 wins"
+     "status": "22 wins"
     },
     {
      "label": "Oklahoma City Thunder",
