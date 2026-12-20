@@ -4,9 +4,9 @@
  "season": 2026,
  "season_label": "2026-27",
  "games_per_team": 82,
- "generated_at": "2026-12-19T14:59:20+00:00",
- "last_game_date": "2026-12-18",
- "games_played_total": 410,
+ "generated_at": "2026-12-20T02:07:59+00:00",
+ "last_game_date": "2026-12-19",
+ "games_played_total": 411,
  "check": {
   "status": "match",
   "mismatches": [],
@@ -176,6 +176,24 @@
    "picked_under": 4
   },
   {
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "conf": "West",
+   "w": 17,
+   "l": 11,
+   "line": 40.5,
+   "gp": 28,
+   "remaining": 54,
+   "proj": 49.8,
+   "result": null,
+   "lean": "over",
+   "flip_after": 7,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 4,
+   "picked_under": 5
+  },
+  {
    "abbr": "DET",
    "name": "Detroit Pistons",
    "conf": "East",
@@ -192,24 +210,6 @@
    "swing": true,
    "picked_over": 6,
    "picked_under": 3
-  },
-  {
-   "abbr": "POR",
-   "name": "Portland Trail Blazers",
-   "conf": "West",
-   "w": 16,
-   "l": 11,
-   "line": 40.5,
-   "gp": 27,
-   "remaining": 55,
-   "proj": 48.6,
-   "result": null,
-   "lean": "over",
-   "flip_after": 6,
-   "flip_on": "loss",
-   "swing": false,
-   "picked_over": 4,
-   "picked_under": 5
   },
   {
    "abbr": "DAL",
@@ -428,24 +428,6 @@
    "picked_under": 5
   },
   {
-   "abbr": "CHA",
-   "name": "Charlotte Hornets",
-   "conf": "East",
-   "w": 9,
-   "l": 17,
-   "line": 37.5,
-   "gp": 26,
-   "remaining": 56,
-   "proj": 28.4,
-   "result": null,
-   "lean": "under",
-   "flip_after": 6,
-   "flip_on": "win",
-   "swing": false,
-   "picked_over": 5,
-   "picked_under": 4
-  },
-  {
    "abbr": "BKN",
    "name": "Brooklyn Nets",
    "conf": "East",
@@ -462,6 +444,24 @@
    "swing": false,
    "picked_over": 2,
    "picked_under": 7
+  },
+  {
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "conf": "East",
+   "w": 9,
+   "l": 18,
+   "line": 37.5,
+   "gp": 27,
+   "remaining": 55,
+   "proj": 27.3,
+   "result": null,
+   "lean": "under",
+   "flip_after": 7,
+   "flip_on": "win",
+   "swing": false,
+   "picked_over": 5,
+   "picked_under": 4
   },
   {
    "abbr": "NOP",
