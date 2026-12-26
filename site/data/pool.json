@@ -4,9 +4,9 @@
  "season": 2026,
  "season_label": "2026-27",
  "games_per_team": 82,
- "generated_at": "2026-12-26T02:07:49+00:00",
+ "generated_at": "2026-12-26T04:14:12+00:00",
  "last_game_date": "2026-12-25",
- "games_played_total": 455,
+ "games_played_total": 456,
  "check": {
   "status": "match",
   "mismatches": [],
@@ -86,24 +86,6 @@
    "picked_under": 4
   },
   {
-   "abbr": "MIN",
-   "name": "Minnesota Timberwolves",
-   "conf": "West",
-   "w": 21,
-   "l": 10,
-   "line": 48.5,
-   "gp": 31,
-   "remaining": 51,
-   "proj": 55.5,
-   "result": null,
-   "lean": "over",
-   "flip_after": 5,
-   "flip_on": "loss",
-   "swing": false,
-   "picked_over": 5,
-   "picked_under": 4
-  },
-  {
    "abbr": "MEM",
    "name": "Memphis Grizzlies",
    "conf": "West",
@@ -120,6 +102,24 @@
    "swing": false,
    "picked_over": 4,
    "picked_under": 5
+  },
+  {
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "conf": "West",
+   "w": 21,
+   "l": 11,
+   "line": 48.5,
+   "gp": 32,
+   "remaining": 50,
+   "proj": 53.8,
+   "result": null,
+   "lean": "over",
+   "flip_after": 4,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 5,
+   "picked_under": 4
   },
   {
    "abbr": "MIA",
@@ -251,15 +251,15 @@
    "abbr": "OKC",
    "name": "Oklahoma City Thunder",
    "conf": "West",
-   "w": 16,
+   "w": 17,
    "l": 14,
    "line": 62.5,
-   "gp": 30,
-   "remaining": 52,
-   "proj": 43.7,
+   "gp": 31,
+   "remaining": 51,
+   "proj": 45.0,
    "result": null,
    "lean": "under",
-   "flip_after": 29,
+   "flip_after": 28,
    "flip_on": "win",
    "swing": false,
    "picked_over": 4,
@@ -2442,7 +2442,7 @@
       "Monta Ellis (Alex)"
      ],
      "winner": false,
-     "status": "16 wins"
+     "status": "17 wins"
     },
     {
      "label": "Minnesota Timberwolves",
