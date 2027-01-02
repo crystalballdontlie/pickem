@@ -4,9 +4,9 @@
  "season": 2026,
  "season_label": "2026-27",
  "games_per_team": 82,
- "generated_at": "2027-01-02T02:07:49+00:00",
+ "generated_at": "2027-01-02T04:14:08+00:00",
  "last_game_date": "2027-01-01",
- "games_played_total": 506,
+ "games_played_total": 510,
  "check": {
   "status": "match",
   "mismatches": [],
@@ -68,36 +68,18 @@
    "picked_under": 4
   },
   {
-   "abbr": "HOU",
-   "name": "Houston Rockets",
-   "conf": "West",
-   "w": 22,
-   "l": 11,
-   "line": 48.5,
-   "gp": 33,
-   "remaining": 49,
-   "proj": 54.7,
-   "result": null,
-   "lean": "over",
-   "flip_after": 5,
-   "flip_on": "loss",
-   "swing": false,
-   "picked_over": 5,
-   "picked_under": 4
-  },
-  {
    "abbr": "PHI",
    "name": "Philadelphia 76ers",
    "conf": "East",
-   "w": 22,
+   "w": 23,
    "l": 12,
    "line": 50.5,
-   "gp": 34,
-   "remaining": 48,
-   "proj": 53.1,
+   "gp": 35,
+   "remaining": 47,
+   "proj": 53.9,
    "result": null,
    "lean": "over",
-   "flip_after": 2,
+   "flip_after": 3,
    "flip_on": "loss",
    "swing": false,
    "picked_over": 5,
@@ -107,19 +89,37 @@
    "abbr": "DAL",
    "name": "Dallas Mavericks",
    "conf": "West",
-   "w": 20,
+   "w": 21,
    "l": 11,
    "line": 33.5,
-   "gp": 31,
-   "remaining": 51,
-   "proj": 52.9,
+   "gp": 32,
+   "remaining": 50,
+   "proj": 53.8,
    "result": null,
    "lean": "over",
-   "flip_after": 18,
+   "flip_after": 20,
    "flip_on": "loss",
    "swing": false,
    "picked_over": 6,
    "picked_under": 3
+  },
+  {
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "conf": "West",
+   "w": 22,
+   "l": 12,
+   "line": 48.5,
+   "gp": 34,
+   "remaining": 48,
+   "proj": 53.1,
+   "result": null,
+   "lean": "over",
+   "flip_after": 4,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 5,
+   "picked_under": 4
   },
   {
    "abbr": "MEM",
@@ -158,6 +158,24 @@
    "picked_under": 4
   },
   {
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "conf": "East",
+   "w": 21,
+   "l": 13,
+   "line": 48.5,
+   "gp": 34,
+   "remaining": 48,
+   "proj": 50.6,
+   "result": null,
+   "lean": "over",
+   "flip_after": 2,
+   "flip_on": "loss",
+   "swing": false,
+   "picked_over": 6,
+   "picked_under": 3
+  },
+  {
    "abbr": "ATL",
    "name": "Atlanta Hawks",
    "conf": "East",
@@ -174,24 +192,6 @@
    "swing": false,
    "picked_over": 5,
    "picked_under": 4
-  },
-  {
-   "abbr": "DET",
-   "name": "Detroit Pistons",
-   "conf": "East",
-   "w": 20,
-   "l": 13,
-   "line": 48.5,
-   "gp": 33,
-   "remaining": 49,
-   "proj": 49.7,
-   "result": null,
-   "lean": "over",
-   "flip_after": 1,
-   "flip_on": "loss",
-   "swing": true,
-   "picked_over": 6,
-   "picked_under": 3
   },
   {
    "abbr": "DEN",
@@ -248,24 +248,6 @@
    "picked_under": 5
   },
   {
-   "abbr": "ORL",
-   "name": "Orlando Magic",
-   "conf": "East",
-   "w": 18,
-   "l": 15,
-   "line": 43.5,
-   "gp": 33,
-   "remaining": 49,
-   "proj": 44.7,
-   "result": null,
-   "lean": "over",
-   "flip_after": 1,
-   "flip_on": "loss",
-   "swing": true,
-   "picked_over": 6,
-   "picked_under": 3
-  },
-  {
    "abbr": "POR",
    "name": "Portland Trail Blazers",
    "conf": "West",
@@ -282,6 +264,24 @@
    "swing": false,
    "picked_over": 4,
    "picked_under": 5
+  },
+  {
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "conf": "East",
+   "w": 18,
+   "l": 16,
+   "line": 43.5,
+   "gp": 34,
+   "remaining": 48,
+   "proj": 43.4,
+   "result": null,
+   "lean": "under",
+   "flip_after": 1,
+   "flip_on": "win",
+   "swing": true,
+   "picked_over": 6,
+   "picked_under": 3
   },
   {
    "abbr": "PHX",
@@ -374,6 +374,24 @@
    "picked_under": 2
   },
   {
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "conf": "East",
+   "w": 15,
+   "l": 19,
+   "line": 46.5,
+   "gp": 34,
+   "remaining": 48,
+   "proj": 36.2,
+   "result": null,
+   "lean": "under",
+   "flip_after": 10,
+   "flip_on": "win",
+   "swing": false,
+   "picked_over": 6,
+   "picked_under": 3
+  },
+  {
    "abbr": "CHA",
    "name": "Charlotte Hornets",
    "conf": "East",
@@ -390,24 +408,6 @@
    "swing": false,
    "picked_over": 5,
    "picked_under": 4
-  },
-  {
-   "abbr": "TOR",
-   "name": "Toronto Raptors",
-   "conf": "East",
-   "w": 14,
-   "l": 19,
-   "line": 46.5,
-   "gp": 33,
-   "remaining": 49,
-   "proj": 34.8,
-   "result": null,
-   "lean": "under",
-   "flip_after": 11,
-   "flip_on": "win",
-   "swing": false,
-   "picked_over": 6,
-   "picked_under": 3
   },
   {
    "abbr": "CHI",
@@ -504,11 +504,11 @@
    "name": "LA Clippers",
    "conf": "West",
    "w": 6,
-   "l": 27,
+   "l": 28,
    "line": 28.5,
-   "gp": 33,
-   "remaining": 49,
-   "proj": 14.9,
+   "gp": 34,
+   "remaining": 48,
+   "proj": 14.5,
    "result": null,
    "lean": "under",
    "flip_after": 9,
@@ -522,11 +522,11 @@
    "name": "Milwaukee Bucks",
    "conf": "East",
    "w": 5,
-   "l": 30,
+   "l": 31,
    "line": 25.5,
-   "gp": 35,
-   "remaining": 47,
-   "proj": 11.7,
+   "gp": 36,
+   "remaining": 46,
+   "proj": 11.4,
    "result": null,
    "lean": "under",
    "flip_after": 9,
@@ -610,7 +610,7 @@
      "pick": "under",
      "state": "off_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "GSW": {
      "pick": "over",
@@ -686,7 +686,7 @@
     },
     "ORL": {
      "pick": "over",
-     "state": "on_pace",
+     "state": "off_pace",
      "lock": false,
      "swing": true
     },
@@ -747,12 +747,212 @@
    "won": 0,
    "lost": 0,
    "pushes": 0,
-   "on_pace": 19,
+   "on_pace": 18,
    "points": 0,
-   "projected": 21,
-   "at_stake": 3,
+   "projected": 20,
+   "at_stake": 2,
    "proj_low": 19,
-   "proj_high": 22,
+   "proj_high": 21,
+   "rank": 1
+  },
+  {
+   "name": "Blake",
+   "picks": {
+    "ATL": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "BOS": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "BKN": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "CHA": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "CHI": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "CLE": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "DAL": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "DEN": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": true
+    },
+    "DET": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": true,
+     "swing": false
+    },
+    "GSW": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "HOU": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "IND": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "LAC": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "LAL": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MEM": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MIA": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MIL": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MIN": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "NOP": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "NYK": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": true,
+     "swing": false
+    },
+    "OKC": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "ORL": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": true
+    },
+    "PHI": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "PHX": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "POR": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": true,
+     "swing": false
+    },
+    "SAC": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "SAS": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "TOR": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "UTA": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "WAS": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    }
+   },
+   "locks": [
+    "DET",
+    "NYK",
+    "POR"
+   ],
+   "won": 0,
+   "lost": 0,
+   "pushes": 0,
+   "on_pace": 18,
+   "points": 0,
+   "projected": 20,
+   "at_stake": 2,
+   "proj_low": 19,
+   "proj_high": 21,
    "rank": 1
   },
   {
@@ -810,7 +1010,7 @@
      "pick": "over",
      "state": "on_pace",
      "lock": true,
-     "swing": true
+     "swing": false
     },
     "GSW": {
      "pick": "over",
@@ -886,7 +1086,7 @@
     },
     "ORL": {
      "pick": "over",
-     "state": "on_pace",
+     "state": "off_pace",
      "lock": false,
      "swing": true
     },
@@ -947,813 +1147,13 @@
    "won": 0,
    "lost": 0,
    "pushes": 0,
-   "on_pace": 17,
-   "points": 0,
-   "projected": 20,
-   "at_stake": 4,
-   "proj_low": 16,
-   "proj_high": 20,
-   "rank": 2
-  },
-  {
-   "name": "Blake",
-   "picks": {
-    "ATL": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "BOS": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "BKN": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "CHA": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "CHI": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "CLE": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "DAL": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "DEN": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": true
-    },
-    "DET": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": true,
-     "swing": true
-    },
-    "GSW": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "HOU": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "IND": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "LAC": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "LAL": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MEM": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MIA": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MIL": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MIN": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "NOP": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "NYK": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": true,
-     "swing": false
-    },
-    "OKC": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "ORL": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": true
-    },
-    "PHI": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "PHX": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "POR": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": true,
-     "swing": false
-    },
-    "SAC": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "SAS": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "TOR": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "UTA": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "WAS": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    }
-   },
-   "locks": [
-    "DET",
-    "NYK",
-    "POR"
-   ],
-   "won": 0,
-   "lost": 0,
-   "pushes": 0,
-   "on_pace": 17,
+   "on_pace": 16,
    "points": 0,
    "projected": 19,
-   "at_stake": 4,
-   "proj_low": 17,
-   "proj_high": 21,
+   "at_stake": 2,
+   "proj_low": 18,
+   "proj_high": 20,
    "rank": 3
-  },
-  {
-   "name": "Monta Ellis (Alex)",
-   "picks": {
-    "ATL": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "BOS": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "BKN": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "CHA": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "CHI": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "CLE": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "DAL": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "DEN": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": true
-    },
-    "DET": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": true
-    },
-    "GSW": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "HOU": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "IND": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "LAC": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "LAL": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MEM": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MIA": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MIL": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MIN": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": true,
-     "swing": false
-    },
-    "NOP": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "NYK": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": true,
-     "swing": false
-    },
-    "OKC": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "ORL": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": true
-    },
-    "PHI": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": true,
-     "swing": false
-    },
-    "PHX": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "POR": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "SAC": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "SAS": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "TOR": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "UTA": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "WAS": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    }
-   },
-   "locks": [
-    "MIN",
-    "NYK",
-    "PHI"
-   ],
-   "won": 0,
-   "lost": 0,
-   "pushes": 0,
-   "on_pace": 15,
-   "points": 0,
-   "projected": 17,
-   "at_stake": 3,
-   "proj_low": 15,
-   "proj_high": 18,
-   "rank": 4
-  },
-  {
-   "name": "Timothy Won",
-   "picks": {
-    "ATL": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "BOS": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "BKN": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": true,
-     "swing": false
-    },
-    "CHA": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "CHI": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "CLE": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "DAL": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "DEN": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": true
-    },
-    "DET": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": true
-    },
-    "GSW": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "HOU": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "IND": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "LAC": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "LAL": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MEM": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MIA": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MIL": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": true,
-     "swing": false
-    },
-    "MIN": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "NOP": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "NYK": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "OKC": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "ORL": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": true
-    },
-    "PHI": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "PHX": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "POR": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "SAC": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": true,
-     "swing": false
-    },
-    "SAS": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "TOR": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "UTA": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "WAS": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    }
-   },
-   "locks": [
-    "BKN",
-    "MIL",
-    "SAC"
-   ],
-   "won": 0,
-   "lost": 0,
-   "pushes": 0,
-   "on_pace": 15,
-   "points": 0,
-   "projected": 17,
-   "at_stake": 3,
-   "proj_low": 14,
-   "proj_high": 17,
-   "rank": 4
-  },
-  {
-   "name": "Jason",
-   "picks": {
-    "ATL": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "BOS": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "BKN": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "CHA": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "CHI": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "CLE": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "DAL": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "DEN": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": true
-    },
-    "DET": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": true
-    },
-    "GSW": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "HOU": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "IND": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "LAC": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "LAL": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MEM": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MIA": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MIL": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "MIN": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "NOP": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "NYK": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "OKC": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": true,
-     "swing": false
-    },
-    "ORL": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": true
-    },
-    "PHI": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "PHX": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "POR": {
-     "pick": "over",
-     "state": "on_pace",
-     "lock": false,
-     "swing": false
-    },
-    "SAC": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "SAS": {
-     "pick": "under",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "TOR": {
-     "pick": "under",
-     "state": "on_pace",
-     "lock": true,
-     "swing": false
-    },
-    "UTA": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": false,
-     "swing": false
-    },
-    "WAS": {
-     "pick": "over",
-     "state": "off_pace",
-     "lock": true,
-     "swing": false
-    }
-   },
-   "locks": [
-    "OKC",
-    "TOR",
-    "WAS"
-   ],
-   "won": 0,
-   "lost": 0,
-   "pushes": 0,
-   "on_pace": 14,
-   "points": 0,
-   "projected": 16,
-   "at_stake": 3,
-   "proj_low": 13,
-   "proj_high": 16,
-   "rank": 6
   },
   {
    "name": "Lisa",
@@ -1810,7 +1210,7 @@
      "pick": "under",
      "state": "off_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "GSW": {
      "pick": "over",
@@ -1886,7 +1286,7 @@
     },
     "ORL": {
      "pick": "under",
-     "state": "off_pace",
+     "state": "on_pace",
      "lock": false,
      "swing": true
     },
@@ -1947,12 +1347,612 @@
    "won": 0,
    "lost": 0,
    "pushes": 0,
-   "on_pace": 12,
+   "on_pace": 13,
+   "points": 0,
+   "projected": 16,
+   "at_stake": 2,
+   "proj_low": 15,
+   "proj_high": 17,
+   "rank": 4
+  },
+  {
+   "name": "Monta Ellis (Alex)",
+   "picks": {
+    "ATL": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "BOS": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "BKN": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "CHA": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "CHI": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "CLE": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "DAL": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "DEN": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": true
+    },
+    "DET": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "GSW": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "HOU": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "IND": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "LAC": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "LAL": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MEM": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MIA": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MIL": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MIN": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": true,
+     "swing": false
+    },
+    "NOP": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "NYK": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": true,
+     "swing": false
+    },
+    "OKC": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "ORL": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": true
+    },
+    "PHI": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": true,
+     "swing": false
+    },
+    "PHX": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "POR": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "SAC": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "SAS": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "TOR": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "UTA": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "WAS": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    }
+   },
+   "locks": [
+    "MIN",
+    "NYK",
+    "PHI"
+   ],
+   "won": 0,
+   "lost": 0,
+   "pushes": 0,
+   "on_pace": 14,
+   "points": 0,
+   "projected": 16,
+   "at_stake": 2,
+   "proj_low": 15,
+   "proj_high": 17,
+   "rank": 4
+  },
+  {
+   "name": "Timothy Won",
+   "picks": {
+    "ATL": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "BOS": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "BKN": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": true,
+     "swing": false
+    },
+    "CHA": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "CHI": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "CLE": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "DAL": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "DEN": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": true
+    },
+    "DET": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "GSW": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "HOU": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "IND": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "LAC": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "LAL": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MEM": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MIA": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MIL": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": true,
+     "swing": false
+    },
+    "MIN": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "NOP": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "NYK": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "OKC": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "ORL": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": true
+    },
+    "PHI": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "PHX": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "POR": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "SAC": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": true,
+     "swing": false
+    },
+    "SAS": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "TOR": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "UTA": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "WAS": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    }
+   },
+   "locks": [
+    "BKN",
+    "MIL",
+    "SAC"
+   ],
+   "won": 0,
+   "lost": 0,
+   "pushes": 0,
+   "on_pace": 14,
+   "points": 0,
+   "projected": 16,
+   "at_stake": 2,
+   "proj_low": 15,
+   "proj_high": 17,
+   "rank": 4
+  },
+  {
+   "name": "Jason",
+   "picks": {
+    "ATL": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "BOS": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "BKN": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "CHA": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "CHI": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "CLE": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "DAL": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "DEN": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": true
+    },
+    "DET": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "GSW": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "HOU": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "IND": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "LAC": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "LAL": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MEM": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MIA": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MIL": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "MIN": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "NOP": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "NYK": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "OKC": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": true,
+     "swing": false
+    },
+    "ORL": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": true
+    },
+    "PHI": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "PHX": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "POR": {
+     "pick": "over",
+     "state": "on_pace",
+     "lock": false,
+     "swing": false
+    },
+    "SAC": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "SAS": {
+     "pick": "under",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "TOR": {
+     "pick": "under",
+     "state": "on_pace",
+     "lock": true,
+     "swing": false
+    },
+    "UTA": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": false,
+     "swing": false
+    },
+    "WAS": {
+     "pick": "over",
+     "state": "off_pace",
+     "lock": true,
+     "swing": false
+    }
+   },
+   "locks": [
+    "OKC",
+    "TOR",
+    "WAS"
+   ],
+   "won": 0,
+   "lost": 0,
+   "pushes": 0,
+   "on_pace": 13,
    "points": 0,
    "projected": 15,
-   "at_stake": 3,
-   "proj_low": 15,
-   "proj_high": 18,
+   "at_stake": 2,
+   "proj_low": 14,
+   "proj_high": 16,
    "rank": 7
   },
   {
@@ -2010,7 +2010,7 @@
      "pick": "over",
      "state": "on_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "GSW": {
      "pick": "under",
@@ -2086,7 +2086,7 @@
     },
     "ORL": {
      "pick": "over",
-     "state": "on_pace",
+     "state": "off_pace",
      "lock": true,
      "swing": true
     },
@@ -2147,11 +2147,11 @@
    "won": 0,
    "lost": 0,
    "pushes": 0,
-   "on_pace": 12,
+   "on_pace": 11,
    "points": 0,
-   "projected": 14,
-   "at_stake": 4,
-   "proj_low": 11,
+   "projected": 12,
+   "at_stake": 3,
+   "proj_low": 12,
    "proj_high": 15,
    "rank": 8
   },
@@ -2210,7 +2210,7 @@
      "pick": "over",
      "state": "on_pace",
      "lock": false,
-     "swing": true
+     "swing": false
     },
     "GSW": {
      "pick": "over",
@@ -2286,7 +2286,7 @@
     },
     "ORL": {
      "pick": "under",
-     "state": "off_pace",
+     "state": "on_pace",
      "lock": false,
      "swing": true
     },
@@ -2347,13 +2347,13 @@
    "won": 0,
    "lost": 0,
    "pushes": 0,
-   "on_pace": 10,
+   "on_pace": 11,
    "points": 0,
-   "projected": 11,
-   "at_stake": 3,
-   "proj_low": 10,
+   "projected": 12,
+   "at_stake": 2,
+   "proj_low": 11,
    "proj_high": 13,
-   "rank": 9
+   "rank": 8
   }
  ],
  "test_note": null,
